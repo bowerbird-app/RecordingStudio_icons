@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-31
+
+### Changed
+- Root and dummy `Gemfile` pins move `recording_studio` from `~> 7.8` at tag `v7.8.0` to `~> 7.17` at tag `v7.17.0`, and `flat_pack` from `~> 0.2` at tag `v0.2.0` to `~> 0.5` at tag `v0.5.42`. These are development and dummy dependencies. The gemspec still requires `recording_studio` `>= 7.0` and `< 8.0`. Runtime gemspec constraints are unchanged.
+
+### Upgrade notes
+- Hosts already on `recording_studio` `>= 7.0` and `< 8.0` do not need a gemspec change.
+- Development checkouts that follow these pins need Recording Studio `v7.17.0` and FlatPack `v0.5.42`.
+- Dummy Tailwind scans the FlatPack 0.5.42 checkout.
+
 ## [0.5.0] - 2026-11-19
 
 ### Changed
@@ -146,7 +156,8 @@ renderers, and dummy demo are unchanged.
 - Install generator for host applications and a dummy app demo
 - Basic test suite with Minitest
 
-[Unreleased]: https://github.com/bowerbird-app/recording_studio_icons/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/bowerbird-app/recording_studio_icons/compare/v0.6.0...HEAD
+[0.6.0]: https://github.com/bowerbird-app/recording_studio_icons/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/bowerbird-app/recording_studio_icons/compare/v0.4.2...v0.5.0
 [0.4.2]: https://github.com/bowerbird-app/recording_studio_icons/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/bowerbird-app/recording_studio_icons/compare/v0.4.0...v0.4.1
