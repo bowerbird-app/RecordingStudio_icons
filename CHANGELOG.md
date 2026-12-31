@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Root and dummy `Gemfile` pins move `recording_studio` from `~> 7.8` at tag `v7.8.0` to `~> 7.17` at tag `v7.17.0`, and `flat_pack` from `~> 0.2` at tag `v0.2.0` to `~> 0.5` at tag `v0.5.42`. These are development and dummy dependencies. The gemspec still requires `recording_studio` `>= 7.0` and `< 8.0`. Runtime gemspec constraints are unchanged.
 - Security: lockfile-only dependency updates (`action_text-trix` 2.1.21, `bcrypt` 3.1.22, `bootsnap` 1.27.1, `brakeman` 8.1.1, `crass` 1.0.10, `devise` 5.0.4, `image_processing` 2.3.4, `kamal` 2.13.0, `msgpack` 1.8.8, `net-ssh` 7.3.11, `nokogiri` 1.20.0, `puma` 8.2.1, `rack` 3.2.9, `rdoc` 8.2.0, `simplecov` 1.3.3, `websocket-driver` 0.9.2, `websocket-extensions` 0.3.0). Dummy `image_processing` pin moves from `~> 1.2` to `~> 2.0` because `~> 1.2` cannot reach the patched 2.x line.
+- Ruby 3.3.14 (.ruby-version) for CVE-2026-132825.
 
 ### Upgrade notes
 - Hosts already on `recording_studio` `>= 7.0` and `< 8.0` do not need a gemspec change.
